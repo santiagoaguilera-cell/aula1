@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f5f1;
+    color: #3b2418;
+    min-height: 100vh;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+}
+
+
+/* =========================
+   LADO ESQUERDO
+========================= */
+
+.welcome {
+    width: 55%;
+    min-height: 100vh;
+    background: #5a3827;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 80px;
+    position: relative;
+    overflow: hidden;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 80px;
+}
+
+.logo span {
+    color: #d6a77a;
+}
+
+.welcome h1 {
+    font-size: 64px;
+    line-height: 1.05;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.welcome p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #e8dcd4;
+    max-width: 480px;
+}
+
+
+/* Elementos decorativos */
+
+.decorative-circle {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.circle-one {
+    width: 400px;
+    height: 400px;
+    right: -150px;
+    top: 100px;
+}
+
+.circle-two {
+    width: 250px;
+    height: 250px;
+    right: 50px;
+    bottom: -100px;
+}
+
+
+/* =========================
+   ÁREA DE LOGIN
+========================= */
+
+.login-area {
+    width: 45%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #fffdfb;
+    padding: 40px;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 430px;
+}
+
+.login-box h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #806d61;
+    margin-bottom: 35px;
+}
+
+
+/* Formulário */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+
+    border: 1px solid #dfd3ca;
+    border-radius: 10px;
+
+    background: #fff;
+    color: #3b2418;
+
+    font-size: 15px;
+    outline: none;
+
+    margin-bottom: 20px;
+
+    transition: 0.2s;
+}
+
+input:focus {
+    border-color: #7b4b32;
+    box-shadow: 0 0 0 3px rgba(123, 75, 50, 0.1);
+}
+
+.forgot {
+    text-align: right;
+    margin-top: -8px;
+    margin-bottom: 25px;
+}
+
+a {
+    color: #75472f;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Botões */
+
+button {
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 10px;
+    padding: 16px;
+    transition: 0.2s;
+}
+
+.login-button {
+    background: #5a3827;
+    color: white;
+}
+
+.login-button:hover {
+    background: #43281d;
+    transform: translateY(-1px);
+}
+
+.create-button {
+    width: 100%;
+    background: transparent;
+    color: #5a3827;
+    border: 1px solid #8b6047;
+}
+
+.create-button:hover {
+    background: #f4ebe5;
+}
+
+
+/* Divisor */
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    color: #a08d80;
+    margin: 25px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    background: #e4d9d1;
+    flex: 1;
+}
+
+
+/* Termos */
+
+.terms {
+    text-align: center;
+    color: #9a8980;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 25px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .welcome {
+        width: 100%;
+        min-height: 45vh;
+        padding: 50px 35px;
+    }
+
+    .logo {
+        margin-bottom: 40px;
+    }
+
+    .welcome h1 {
+        font-size: 44px;
+    }
+
+    .welcome p {
+        font-size: 16px;
+    }
+
+    .login-area {
+        width: 100%;
+        min-height: 55vh;
+        padding: 40px 25px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .welcome {
+        min-height: 42vh;
+        padding: 35px 25px;
+    }
+
+    .logo {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+
+    .welcome h1 {
+        font-size: 38px;
+    }
+
+    .welcome p {
+        font-size: 14px;
+    }
+
+    .login-area {
+        padding: 35px 20px;
+    }
+
+    .login-box h2 {
+        font-size: 30px;
+    }
+
+    .circle-one {
+        width: 250px;
+        height: 250px;
+        right: -130px;
+    }
+}
